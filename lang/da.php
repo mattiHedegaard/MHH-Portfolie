@@ -48,7 +48,7 @@ return [
     "p_ghost_title" => "Ghost Patrol - Semesterprojekt",
     "p_ghost_text" => "Dette projekt er lavet som semesterprojekt på 5. semester som Medialogistuderende. Projektet handlede om at distrahere børn under nåleoperationer som blodprøvetagning. Det består af et VR-spil, Ghost Patrol, hvor børn skal fange spøgelser, mens de bærer specialudviklede haptiske armbånd.
     Projektet tager udgangspunkt i Gate Control Theory, som populært sagt handler om, at vibrationer kan dæmpe smertesignaler til hjernen. Med kombinationen af armbåndene og VR-spillet fandt vi en forskel i oplevet smerte med og uden vibrationer.
-    Du er også velkommen til at se repositoriet for de haptiske armbånd, der blev brugt i projektet.",
+    Jeg vil også anbefale dig at kigge på repositoriet for de haptiske armbånd, der blev brugt i projektet.",
     // But Worse
     "p_bw_title" => "But Worse - Lost in Random",
     "p_bw_text" => "Dette projekt blev lavet som en del af kurset Programmering af interaktive 3D-verdener, hvor vi skulle lave en 'But Worse'-kopi af et valgfrit spil.
@@ -176,13 +176,13 @@ return [
     "a_jam_title" => "Techathon & GameJam",
     "a_jam_text" => "Jeg nyder at udfordre mig selv og få nye oplevelser. Derfor nyder jeg at deltage i Techathon og GameJams, hvor man på en kort periode, ofte 24-94 timer, skal udvikle et produkt eller spil ud fra et tema.",
     "a_engine_title" => "Benzin i Blodet",
-    "a_engine_text" => "Jeg er vildt med gamle motorer og har derfor lidt af hvert af gamle motorer til at stå.
+    "a_engine_text" => "Jeg er vild med gamle motorer og har derfor lidt af hvert af gamle motorer til at stå.
     Jeg er Volvo-mand og har derfor kørt lidt af hvert efterhånden, fra den mindre 460 til de ældre 740 og 850.
-    Derudover har både jeg og min forlovede en Suzuki DM50 Samurai, som jeg passer og plejer, så de kan komme på tur rundt i Jylland om sommeren, både med Kirsten og mine kammerater.",
+    Derudover har både jeg og min forlovede kirsten en Suzuki DM50 Samurai, som jeg passer og plejer, så de kan komme på tur rundt i Jylland om sommeren, både med Kirsten og mine kammerater.",
     "a_nature_title" => "Natur & Vildt",
     "a_nature_text" => "Jeg elsker naturen og den friske luft, og jeg kommer gerne udenfor, når jeg har mulighed for det. Derfor har jeg taget jagttegn, som jeg bruger til at komme ud i skoven og nyde de kolde vintermorgener og tidlige sommermorgener. Nogle gange tager jeg af sted alene, andre gange sammen med kammerater.",
     "a_computer_title" => "Foran Skærmen",
-    "a_computer_text" => "Jeg bruger meget tid foran computeren. Det er her, de fleste af mine projekter tager form, men det er også her, jeg spiller. Jeg kører simulatorløb i både rallybiler og Le Mans-biler, og jeg kan godt lide de gode historier i singleplayer-spil.
+    "a_computer_text" => "Jeg bruger meget tid foran computeren. Det er her, de fleste af mine projekter tager form, men det er også her, jeg spiller. Jeg kører simulatorløb i alt fra gamle rallybiler til Le Mans-biler, og jeg kan godt lide de gode historier i singleplayer-spil.
     I multiplayer foretrækker jeg de mere skøre og sjove spil, som jeg spiller sammen med mine kammerater. De bor rundt omkring i hele Danmark, så onlineverdenen hjælper os med at holde kontakten og have det sjovt sammen på trods af afstanden.",
 
     //Contact

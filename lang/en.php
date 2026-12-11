@@ -48,7 +48,7 @@ return [
     "p_ghost_title" => "Ghost Patrol - Semester Project",
     "p_ghost_text" => "This project was made as a semester project in the 5th semester as a Medialogy student. The project was about distracting children during needle procedures such as blood sampling. It consists of a VR game, Ghost Patrol, where children have to catch ghosts while wearing custom-made haptic armbands.
     The project is based on the Gate Control Theory, which, put simply, is about vibrations being able to dampen pain signals to the brain. With the combination of the armbands and the VR game, we found a difference in perceived pain with and without vibrations.
-    You are also welcome to look at the repository for the haptic armbands that were used in the project.",
+    I would also recommend that you look at the repository for the haptic armbands used in this project.",
     // But Worse
     "p_bw_title" => "But Worse - Lost in Random",
     "p_bw_text" => "This project was made as part of the course Programming of Interactive 3D Worlds, where we had to make a 'But Worse' copy of a game of our choice.
@@ -177,11 +177,11 @@ return [
     "a_engine_title" => "Petrolhead",
     "a_engine_text" => "I love old engines and therefore have a bit of everything in old engines standing around.
     I am a Volvo guy and have therefore driven a bit of everything, from the smaller 460 to the older 740 and 850.
-    In addition, both my fiancée and I have a Suzuki DM50 Samurai, which I maintain and look after so they can go on trips around Jutland in the summer, both with Kirsten and with my friends.",
+    In addition, both my fiancée kirsten and I have a Suzuki DM50 Samurai, which I maintain and look after so they can go on trips around Jutland in the summer, both with Kirsten and with my friends.",
     "a_nature_title" => "Nature & Wildlife",
     "a_nature_text" => "I love nature and the fresh air, and I happily go outside whenever I get the chance. That is why I have taken a hunting licence, which I use to get out into the forest and enjoy the cold winter mornings and early summer mornings. Sometimes I go out alone, other times with friends.",
     "a_computer_title" => "In Front of the Screen",
-    "a_computer_text" => "I spend a lot of time at my computer. It's where most of my projects take shape, but it's also where I play games. I do sim racing, both in rally cars and Le Mans cars, and I enjoy the good stories in single-player games.
+    "a_computer_text" => "I spend a lot of time at my computer. It's where most of my projects take shape, but it's also where I play games. I do sim racing, in everything from old rally cars to Le Mans cars, and I enjoy the good stories in single-player games.
     In multiplayer I prefer the goofier, more fun games, which I play with my friends. They live all over Denmark, so the online world helps us stay in touch and have fun together despite the distance.",
 
     //Contact
