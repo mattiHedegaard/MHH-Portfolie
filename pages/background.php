@@ -61,6 +61,7 @@
                     <li><?= t('sk_js') ?></li>
                     <li><?= t('sk_php') ?></li>
                     <li><?= t('sk_json') ?></li>
+                    <li><?= t('sk_sql') ?></li>
                     <li><?= t('sk_jquery') ?></li>
                 </ul>
             </div>

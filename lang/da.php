@@ -103,6 +103,7 @@ return [
     "sk_php" => "PHP",
     "sk_json" => "JSON",
     "sk_jquery" => "jQuery",
+    "sk_sql" => "SQL",
     "sk_database_lan" => "SQL, MongoDB",
     // Group 3
     "sk_arduino" => "Arduino",

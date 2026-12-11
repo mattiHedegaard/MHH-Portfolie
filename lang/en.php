@@ -101,6 +101,7 @@ return [
     "sk_js" => "JavaScript",
     "sk_php" => "PHP",
     "sk_json" => "JSON",
+    "sk_sql" => "SQL",
     "sk_jquery" => "jQuery",
     "sk_database_lan" => "SQL, MongoDB",
     // Group 3
